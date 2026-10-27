@@ -21,6 +21,41 @@
 
 # Ethereum Virtual Machine GNU Privacy Guard (EVM GNUPG) documentation
 
+# Implementations
+
+Reference implementations are available
+for PC (C (GnuPG) + GNU Bash, node.js compatible
+ES6 module) and browsers (ES6 module), using
+almost the same codebase.
+
+The reference client implementations are written
+using the Crash libraries
+([Crash Bash](
+    https://github.com/themartiancompany/crash-bash)
+and
+[Crash Javascript](
+  https://github.com/themartiancompany/crash-js)
+for ease of reading by as most
+readers as possible.
+
+The OpenPGP on Ethereum aims to be neutral and does
+so in in particular supporting both the FreePG
+(GNU Bash, GnuPG >=v2.5) and IETF OpenPGP quantum
+resistant (Javascript, OpenPGP.js) cipher schemes.
+
+The OpenPGP on Ethereum specification by The Martian
+Company does not foresee providing OpenPGP
+algorithms implementations directly unless
+required by circumstances.
+
+The Martian Company reference clients implementation
+relies on the
+[DogeOS](
+  https://github.com/themartiancompany/dogeos)
+operating system superset to produce and
+distribute packages for the Android, GNU/Linux
+and Windows operating systems.
+
 # OpenPGP on Ethereum specification
 
 The EVM GNUPG program is the reference implementation of

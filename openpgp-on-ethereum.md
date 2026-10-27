@@ -41,12 +41,23 @@ username@address
 An EOA OpenPGP key is defined
 valid according to a source
 when the the source has published
-the key on an EVM OpenPGP Key Server
+the key on an
+[EVM OpenPGP Key Server](
+  https://github.com/themartiancompany/evm-openpgp-keyserver)
 deployment.
 
 When the source is the EOA
 itself, the key is defined
 valid.
+
+## Revisions
+
+Revisions for the OpenPGP on Ethereum specification
+must provide
+[Ethereum Virtual Machine File System](
+  https://github.com/themartiancompany/evmfs)
+sources for its reference implementations
+sources and binaries.
 
 ## License
 
