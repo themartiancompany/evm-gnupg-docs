@@ -24,10 +24,18 @@
 # OpenPGP on Ethereum specification
 
 The EVM GNUPG program is the reference implementation of
-the "OpenPGP on Ethereum" specification, which can
+the *OpenPGP on Ethereum* specification, which can
 be read at this
 [page](
   openpgp-on-ethereum.md).
+
+Both the
+  [Ur](
+    https://github.com/themartiancompany/ur)
+undeletable application store and the
+[EVM Source Contracts Index](
+  https://github.com/themartiancompany/evm-source-contracts-index)
+support the OpenPGP on Ethereum specification.
 
 ## Command manuals
 
