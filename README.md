@@ -27,7 +27,7 @@ The EVM GNUPG program is the reference implementation of
 the *OpenPGP on Ethereum* specification, which can
 be read at this
 [page](
-  openpgp-on-ethereum.md).
+  https://themartiancompany.github.io/evm-gnupg-docs/openpgp-on-ethereum.html).
 
 ## Programs supporting the specification
 
@@ -74,16 +74,28 @@ operating system superset to produce and
 distribute packages for the Android, GNU/Linux
 and Windows operating systems.
 
+## Documentation
+
+Documentation in HTML format is available on the
+[Github pages](
+  https://themartiancompany.github.io/evm-gnupg-docs)
+of the
+[`docs`](
+  https://github.com/themartiancompany/evm-gnupg-docs)
+submodule documentation source repository.
+
 ## Command manuals
 
-The manuals for the command-line programs
-can be consulted from the [repo source](
-  ../man)
-or with your preferred manual pages viewer.
+The commands manuals are available on the
+[Github pages](
+  https://themartiancompany.github.io/evm-gnupg-man)
+of the
+[`man`](
+  https://github.com/themartiancompany/evm-gnupg-man).
 
-Manual pages are available for both
-`evm-openpgp-key-publish`
-and `evm-openpgp-key-receive`.
+Upon installation, manuals can be consulted
+with your preferred manual pages viewer using
+the `man` command.
 
 ## License
 
