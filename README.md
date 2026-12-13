@@ -78,30 +78,6 @@ operating system superset to produce and
 distribute packages for the Android, GNU/Linux
 and Windows operating systems.
 
-## Documentation
-
-Documentation in HTML format is available on the
-[Github pages](
-  https://themartiancompany.github.io/evm-gnupg-docs)
-of the
-[`docs`](
-  https://github.com/themartiancompany/evm-gnupg-docs)
-submodule documentation source repository.
-
-## Command manuals
-
-The commands manuals are available on the
-[Github pages](
-  https://themartiancompany.github.io/evm-gnupg-man)
-of the
-[`man`](
-  https://github.com/themartiancompany/evm-gnupg-man)
-submodule directory.
-
-Upon installation, manuals can be consulted
-with your preferred manual pages viewer using
-the `man` command.
-
 ## License
 
 This documentation is released by Pellegrino Prevete under the terms
