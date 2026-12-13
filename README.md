@@ -42,8 +42,9 @@ support the OpenPGP on Ethereum specification.
 # Implementations
 
 Reference implementations are available
-for PC (C (GnuPG) + GNU Bash, node.js compatible
-ES6 module) and browsers (ES6 module), using
+for PC (C (GnuPG) + GNU Bash, Javascript,
+node.js compatible ES6 module) and
+browsers (ES6 module), using
 almost the same codebase.
 
 The reference client implementations are written
@@ -52,14 +53,17 @@ using the Crash libraries
     https://github.com/themartiancompany/crash-bash)
 and
 [Crash Javascript](
-  https://github.com/themartiancompany/crash-js)
+  https://github.com/themartiancompany/crash-js))
 for ease of reading by as most
 readers as possible.
 
 The OpenPGP on Ethereum aims to be neutral and does
 so in in particular supporting both the FreePG
-(GNU Bash, GnuPG >=v2.5) and IETF OpenPGP quantum
-resistant (Javascript, OpenPGP.js) cipher schemes.
+(GNU Bash, *GnuPG >=v2.5*) and IETF OpenPGP quantum
+resistant (Javascript,
+[OpenPGP.js](
+  https://github.com/openpgpjs/openpgpjs))
+cipher schemes.
 
 The OpenPGP on Ethereum specification by The Martian
 Company does not foresee providing OpenPGP

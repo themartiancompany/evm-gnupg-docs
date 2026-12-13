@@ -230,7 +230,6 @@ build-gh-pages:
 	git \
 	  add \
 	    *".html" \
-	    "media" \
 	    "COPYING"; \
 	git \
  	  commit \
