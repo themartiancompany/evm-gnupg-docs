@@ -21,7 +21,21 @@
 
 # Ethereum Virtual Machine GNU Privacy Guard (EVM GNUPG) documentation
 
-# OpenPGP on Ethereum specification
+## Command manuals
+
+The commands manuals are available on the
+[Github pages](
+  https://themartiancompany.github.io/evm-gnupg-man)
+of the
+[`man`](
+  https://github.com/themartiancompany/evm-gnupg-man)
+submodule directory.
+
+Upon installation, manuals can be consulted
+with your preferred manual pages viewer using
+the `man` command.
+
+## OpenPGP on Ethereum specification
 
 The EVM GNUPG program is the reference implementation of
 the *OpenPGP on Ethereum* specification, which can
@@ -29,7 +43,7 @@ be read at this
 [page](
   https://themartiancompany.github.io/evm-gnupg-docs/openpgp-on-ethereum.html).
 
-## Programs supporting the specification
+### Programs supporting the specification
 
 Both the
   [Ur](
@@ -39,7 +53,7 @@ undeletable application store and the
   https://github.com/themartiancompany/evm-source-contracts-index)
 support the OpenPGP on Ethereum specification.
 
-# Implementations
+### Implementations
 
 Reference implementations are available
 for PC (C (GnuPG) + GNU Bash, Javascript,
