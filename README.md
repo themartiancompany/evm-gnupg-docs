@@ -95,7 +95,8 @@ The commands manuals are available on the
   https://themartiancompany.github.io/evm-gnupg-man)
 of the
 [`man`](
-  https://github.com/themartiancompany/evm-gnupg-man).
+  https://github.com/themartiancompany/evm-gnupg-man)
+submodule directory.
 
 Upon installation, manuals can be consulted
 with your preferred manual pages viewer using
