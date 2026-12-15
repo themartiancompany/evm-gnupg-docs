@@ -240,14 +240,14 @@ build-gh-pages:
 	    "build" \
 	  remote \
 	    add \
-	      "origin" \
+	      "origin-$(_GITHUB_NS)" \
 	      "github:$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" || \
 	true; \
 	git \
 	  -C \
 	    "build" \
 	  pull \
-	    "origin" \
+	    "origin-$(_GITHUB_NS)" \
 	      "gh-pages" || \
 	true; \
 	cd \
@@ -282,7 +282,7 @@ publish-gh-pages:
 	  "build"; \
 	git \
 	  push \
-	    "origin" \
+	    "origin-$(_GITHUB_NS)" \
 	    "gh-pages" \
 	    --force || \
 	true
