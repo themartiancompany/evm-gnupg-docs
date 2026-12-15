@@ -23,13 +23,16 @@
 
 ## Command manuals
 
-The commands manuals are available on the
+The commands manuals are available in HTML format on
+[`evm-gnupg.man.humaninstrumentalityproject.org`](
+  https://evm-gnupg.man.humaninstrumentalityproject.org)
+and on the
 [Github pages](
   https://themartiancompany.github.io/evm-gnupg-man)
 of the
 [`man`](
   https://github.com/themartiancompany/evm-gnupg-man)
-submodule directory.
+submodule directory in the program's source code tree.
 
 Upon installation, manuals can be consulted
 with your preferred manual pages viewer using
@@ -38,10 +41,10 @@ the `man` command.
 ## OpenPGP on Ethereum specification
 
 The EVM GNUPG program is the reference implementation of
-the *OpenPGP on Ethereum* specification, which can
-be read at this
+the *OpenPGP on Ethereum* specification.
+Its full text can be read at this
 [page](
-  https://themartiancompany.github.io/evm-gnupg-docs/openpgp-on-ethereum.html).
+  https://evm-gnupg.docs.humaninstrumentalityproject.org/openpgp-on-ethereum.html).
 
 ### Programs supporting the specification
 
@@ -87,7 +90,7 @@ required by circumstances.
 The Martian Company reference clients implementation
 relies on the
 [DogeOS](
-  https://github.com/themartiancompany/dogeos)
+  https://dogeos.humaninstrumentalityproject.org)
 operating system superset to produce and
 distribute packages for the Android, GNU/Linux
 and Windows operating systems.
@@ -95,4 +98,6 @@ and Windows operating systems.
 ## License
 
 This documentation is released by Pellegrino Prevete under the terms
-of the GNU Affero General Public License version 3.
+of the
+[GNU Affero General Public License version 3](
+  COPYING).
