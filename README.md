@@ -24,8 +24,10 @@
 ## Command manuals
 
 The commands manuals are available in HTML format on
-[`evm-gnupg.man.humaninstrumentalityproject.org`](
-  https://evm-gnupg.man.humaninstrumentalityproject.org)
+<nobr>
+  [`evm-gnupg.man.humaninstrumentalityproject.org`](
+    https://evm-gnupg.man.humaninstrumentalityproject.org)
+</nobr>
 and on the
 [Github pages](
   https://themartiancompany.github.io/evm-gnupg-man)
